@@ -18,7 +18,6 @@ export default function LoginPageComponent() {
   const form = useForm({
     mode: "uncontrolled",
     initialValues: { email: "", password: "" },
-
     // functions will be used to validate values at corresponding key
     validate: {
       email: (value) => (/^\S+@\S+$/.test(value) ? null : "Invalid email"),
